@@ -120,4 +120,47 @@ function get_slot_options(slot_data)
 		print("The apworld this was generated with did not include slot data neccessary to fill certain options. Double check options please. You can find an updated apworld at PR #4031 on Github.")
 		Tracker:FindObjectForCode("missing_CorSkipToggle").Active = true
 	end
+
+
+	if slot_data["SuperBosses"] ~= nil then
+		local obj = Tracker:FindObjectForCode("opt_superbosses")
+		local stage = slot_data["SuperBosses"]
+		if stage >= 1 then
+			stage = 1
+		end
+		if obj then
+			obj.CurrentStage = stage
+		end
+	else
+		print("The apworld this was generated with did not include slot data neccessary to fill certain options. Double check options please. You can find an updated apworld at PR #4031 on Github.")
+		Tracker:FindObjectForCode("missing_SuperBosses").Active = true
+	end
+
+	if slot_data["AtlanticaToggle"] ~= nil then
+		local obj = Tracker:FindObjectForCode("opt_atlantica")
+		local stage = slot_data["AtlanticaToggle"]
+		if stage >= 1 then
+			stage = 1
+		end
+		if obj then
+			obj.CurrentStage = stage
+		end
+	else
+		print("The apworld this was generated with did not include slot data neccessary to fill certain options. Double check options please. You can find an updated apworld at PR #4031 on Github.")
+		Tracker:FindObjectForCode("missing_AtlanticaToggle").Active = true
+	end
+
+	if slot_data["Cups"] ~= nil then
+		local obj = Tracker:FindObjectForCode("opt_cups")
+		local stage = slot_data["Cups"]
+		if stage >= 2 then
+			stage = 2
+		end
+		if obj then
+			obj.CurrentStage = stage
+		end
+	else
+		print("The apworld this was generated with did not include slot data neccessary to fill certain options. Double check options please. You can find an updated apworld at PR #4031 on Github.")
+		Tracker:FindObjectForCode("missing_Cups").Active = true
+	end
 end

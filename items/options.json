@@ -224,5 +224,71 @@
                 "inherit_codes": false
             }
         ]
+    },
+    {
+        "name": "Atlantica",
+        "type": "progressive",
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Atlantica: No",
+                "img": "images/items/Teamwork.png",
+                "img_mods": "@disabled",
+                "codes": "opt_atlantica,opt_atlantica_no"
+            },
+            {
+                "name": "Atlantica: Yes",
+                "img": "images/items/Teamwork.png",
+                "codes": "opt_atlantica,opt_atlantica_yes",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "SuperBosses",
+        "type": "progressive",
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "SuperBosses: No",
+                "img": "images/items/Teamwork.png",
+                "img_mods": "@disabled",
+                "codes": "opt_superbosses,opt_superbosses_no"
+            },
+            {
+                "name": "SuperBosses: Yes",
+                "img": "images/items/Teamwork.png",
+                "codes": "opt_superbosses,opt_superbosses_yes",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Cups",
+        "type": "progressive",
+        "loop": true,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Cups: No Cups",
+                "img": "images/items/Teamwork.png",
+                "img_mods": "@disabled",
+                "codes": "opt_cups,opt_cups_no_cups"
+            },
+            {
+                "name": "Cups: Cups",
+                "img": "images/items/Teamwork.png",
+                "codes": "opt_cups,opt_cups_cups",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cups: Cups and Hades Paradox",
+                "img": "images/items/Teamwork.png",
+                "codes": "opt_cups,opt_cups_cups_and_hades_paradox",
+                "inherit_codes": true
+            }
+        ]
     }
 ]

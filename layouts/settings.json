@@ -31,6 +31,11 @@
                                 "opt_leveldepth",
                                 "opt_dgstats",
                                 "opt_corskip"
+                            ],
+                            [
+                                "opt_superbosses",
+                                "opt_cups",
+                                "opt_atlantica"
                             ]
                         ]
                     }
